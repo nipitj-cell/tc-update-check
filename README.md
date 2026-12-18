@@ -1,6 +1,4 @@
-# tc-sync-watch
-
-repo นี้คือ skill `eng-spec-change-watch` (ชื่อ repo เปลี่ยนเป็น `tc-sync-watch` ชื่อ skill และคำสั่ง `/eng-spec-change-watch` ไม่เปลี่ยน)
+# tc-update-check
 
 Agent skill สำหรับ QA: **กวาด ticket ที่เขียน test case ไปแล้ว แล้วบอกว่า spec (AC / EC / business rules) เปลี่ยนหรือเปล่า** หลังจากที่เราเขียน TC
 
@@ -45,11 +43,11 @@ Agent skill สำหรับ QA: **กวาด ticket ที่เขีย�
 ## 3. ติดตั้ง
 
 ```bash
-git clone https://github.com/nipitj-cell/tc-sync-watch.git
-ln -s "$PWD/tc-sync-watch" ~/.claude/skills/eng-spec-change-watch
+git clone https://github.com/nipitj-cell/tc-update-check.git
+ln -s "$PWD/tc-update-check" ~/.claude/skills/tc-update-check
 ```
 
-เปิด session ใหม่ของ Claude Code แล้วพิมพ์ `/eng-spec-change-watch` เพื่อเรียกใช้
+เปิด session ใหม่ของ Claude Code แล้วพิมพ์ `/tc-update-check` เพื่อเรียกใช้
 
 > ใช้ agent ตัวอื่น: skill นี้เขียนเป็นภาษากลาง ไม่ผูกกับเครื่องมือ — ให้ agent อ่าน `SKILL.md` ตามวิธีโหลด skill ของ agent นั้น
 
@@ -71,9 +69,9 @@ ln -s "$PWD/tc-sync-watch" ~/.claude/skills/eng-spec-change-watch
 เรียกใช้:
 
 ```
-/eng-spec-change-watch 7d            # ย้อนหลัง 7 วัน
-/eng-spec-change-watch 2026-12-15    # ตั้งแต่วันที่ระบุ
-/eng-spec-change-watch               # นับจากรอบตรวจล่าสุดของแต่ละ ticket
+/tc-update-check 7d            # ย้อนหลัง 7 วัน
+/tc-update-check 2026-12-15    # ตั้งแต่วันที่ระบุ
+/tc-update-check               # นับจากรอบตรวจล่าสุดของแต่ละ ticket
 ```
 
 skill จะทำตามลำดับนี้:
@@ -172,7 +170,7 @@ python3 -I -m unittest discover -s scripts/tests
 ## 10. โครงสร้างไฟล์
 
 ```
-tc-sync-watch/
+tc-update-check/
 ├── SKILL.md                      ตัว skill (Usage · Acceptance Criteria · Steps · Output Template · Do Not · Next)
 ├── README.md                     ไฟล์นี้
 ├── examples/issue.sample.json    ตัวอย่างสังเคราะห์สำหรับลองสคริปต์

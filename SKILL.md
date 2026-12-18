@@ -1,26 +1,26 @@
 ---
-name: eng-spec-change-watch
+name: tc-update-check
 description: >
   Use when the team wants to know whether tickets that already have test cases were changed
   since the last check — description edits to AC / EC / business rules, and new comments.
-  Triggered by /eng-spec-change-watch or when a QA asks "did the spec change since we wrote the TCs?".
+  Triggered by /tc-update-check or when a QA asks "did the spec change since we wrote the TCs?".
   Covers: finding changed tickets, computing the net AC/EC/business-rule diff from the ticket
   history, reporting who changed what, and handing the chosen tickets to the TC-prep skill.
   Do NOT use for: writing or editing test cases (use the project's TC-writing skill),
   filing bugs (use the project's bug-filing skill), or reviewing TC quality (use the project's TC-review skill).
 ---
 
-# eng-spec-change-watch — Spec change sweep for tickets with test cases
+# tc-update-check — Spec change sweep for tickets with test cases
 
 ใช้สำหรับกวาด ticket ที่ทำ test case ไปแล้ว เพื่อหาว่า spec (AC / EC / business rules) เปลี่ยนหลังจากเขียน TC หรือไม่ แล้วรายงานให้คนตัดสินใจว่าจะอัปเดต TC ตัวไหน — skill นี้ **อ่านอย่างเดียว** ไม่แก้ TC, ticket, ชีท หรือช่องทางแชทเอง
 
 ## Usage
 
 ```
-/eng-spec-change-watch [since]
+/tc-update-check [since]
 ```
 
-ตัวอย่าง: `/eng-spec-change-watch 7d` · `/eng-spec-change-watch 2026-12-15` · ไม่ใส่ `since` = นับจากรอบตรวจล่าสุดของแต่ละ ticket
+ตัวอย่าง: `/tc-update-check 7d` · `/tc-update-check 2026-12-15` · ไม่ใส่ `since` = นับจากรอบตรวจล่าสุดของแต่ละ ticket
 
 ## สกิลนี้ทำอะไรบ้าง
 
