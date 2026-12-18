@@ -1,0 +1,50 @@
+{
+  "changelog": {
+    "histories": [
+      {
+        "created": "2026-12-01T10:00:00.000+0700",
+        "author": {
+          "displayName": "Dev One",
+          "accountId": "acc-dev"
+        },
+        "items": [
+          {
+            "field": "description",
+            "fromString": "",
+            "toString": "*Acceptance Criteria:*\n||No.||Description||Expected||\n|AC_01|Given login page, When submit valid form|Then see home|\n|AC_02|Given empty form, When submit|Then see error|\n\n*Exceptional Case:*\n||No.||Description||Expected||\n|EC_01|Given server down, When submit|Then see retry|\n"
+          }
+        ]
+      },
+      {
+        "created": "2026-12-10T10:00:00.000+0700",
+        "author": {
+          "displayName": "Dev One",
+          "accountId": "acc-dev"
+        },
+        "items": [
+          {
+            "field": "description",
+            "fromString": "*Acceptance Criteria:*\n||No.||Description||Expected||\n|AC_01|Given login page, When submit valid form|Then see home|\n|AC_02|Given empty form, When submit|Then see error|\n\n*Exceptional Case:*\n||No.||Description||Expected||\n|EC_01|Given server down, When submit|Then see retry|\n",
+            "toString": "*Acceptance Criteria:*\n||No.||Description||Expected||\n|AC_01|Given login page, When submit valid form|Then see home|\n|AC_02|Given empty form, When submit|Then see inline error under each field|\n\n*Exceptional Case:*\n||No.||Description||Expected||\n|EC_01|Given server down, When submit|Then see retry|\n|EC_02|Given slow network, When submit|Then see spinner|\n"
+          },
+          {
+            "field": "status"
+          }
+        ]
+      }
+    ]
+  },
+  "fields": {
+    "comment": {
+      "comments": [
+        {
+          "created": "2026-12-11T09:00:00.000+0700",
+          "author": {
+            "displayName": "QA One",
+            "accountId": "acc-qa"
+          }
+        }
+      ]
+    }
+  }
+}
