@@ -1,4 +1,6 @@
-# eng-spec-change-watch
+# tc-sync-watch
+
+repo นี้คือ skill `eng-spec-change-watch` (ชื่อ repo เปลี่ยนเป็น `tc-sync-watch` ชื่อ skill และคำสั่ง `/eng-spec-change-watch` ไม่เปลี่ยน)
 
 Agent skill สำหรับ QA: **กวาด ticket ที่เขียน test case ไปแล้ว แล้วบอกว่า spec (AC / EC / business rules) เปลี่ยนหรือเปล่า** หลังจากที่เราเขียน TC
 
@@ -43,8 +45,8 @@ Agent skill สำหรับ QA: **กวาด ticket ที่เขีย�
 ## 3. ติดตั้ง
 
 ```bash
-git clone https://github.com/nipitj-cell/eng-spec-change-watch.git
-ln -s "$PWD/eng-spec-change-watch" ~/.claude/skills/eng-spec-change-watch
+git clone https://github.com/nipitj-cell/tc-sync-watch.git
+ln -s "$PWD/tc-sync-watch" ~/.claude/skills/eng-spec-change-watch
 ```
 
 เปิด session ใหม่ของ Claude Code แล้วพิมพ์ `/eng-spec-change-watch` เพื่อเรียกใช้
@@ -170,7 +172,7 @@ python3 -I -m unittest discover -s scripts/tests
 ## 10. โครงสร้างไฟล์
 
 ```
-eng-spec-change-watch/
+tc-sync-watch/
 ├── SKILL.md                      ตัว skill (Usage · Acceptance Criteria · Steps · Output Template · Do Not · Next)
 ├── README.md                     ไฟล์นี้
 ├── examples/issue.sample.json    ตัวอย่างสังเคราะห์สำหรับลองสคริปต์
